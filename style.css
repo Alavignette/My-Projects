@@ -1,0 +1,149 @@
+
+
+/* items */
+.items{
+    position: relative;
+    top: 350px;
+    left: 1200px;
+    width: 250px;
+    height: 650px;
+    background-color: white;
+    border-radius: 25px;
+    font-size: 13em;
+    border-style: solid;
+    border-color: black;
+
+}
+#item1{
+position: relative;
+left: 450px;
+}
+#item2{
+position: relative;
+top: -306px;
+left: 770px;
+}
+#item3{
+position: relative;
+top: -960px;
+left: 1100px;
+}
+
+.ViewButtons{
+    background-color: darkorange;
+    color: white;
+    letter-spacing: 1px;
+    font-weight: 500;
+    font-size: 1.5em;
+    font-family: Arial, sans-serif;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    border-style: solid;
+    border-color: black;
+    height: 40px;
+    width: 210px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+.ViewButtons:hover{
+    transform: scale(1.025);
+}
+#ViewButton1{
+    position: relative;
+    top: -1365px;
+    left: 1125px;
+}
+#ViewButton2{
+    position: relative;
+    left: 260px;
+    top: -1365px;
+}
+#ViewButton3{
+    position: relative;
+    left: 365px;
+    top: -1365px;
+}
+
+
+/*menu*/
+.menu{
+position: relative;
+top: -2000px;
+border-radius: 10px;
+background-color: darkorange;
+color: white;
+width: 200px;
+height: 50px;
+border-style: solid;
+border-color: black;
+font-size: 2em;
+font-family: Arial;
+cursor: pointer;
+text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+letter-spacing: 1px;
+transition: transform 0.2s, ease;
+}
+.menu:hover{
+transform: scale(1.025)
+}
+#Home{
+position: relative;
+left: -540px;
+top: -2300px;
+}
+#Shop{
+position: relative;
+left: -745px;
+top: -2150px;
+}
+#reviews{
+position: relative;
+left: -950px;
+top: -2000px;
+}
+
+
+/*other*/
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+/* banner */
+body {
+    margin: 0;
+}
+
+#banner {
+    position: relative;
+    top: -2000px;
+    left: 400px;
+    width: 100%;
+    height: 330px;
+    width: 1000px;
+    overflow: hidden;
+}
+
+#banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.container{
+    position: relative;
+}
